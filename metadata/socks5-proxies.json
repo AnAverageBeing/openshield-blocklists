@@ -4,12 +4,13 @@
   "name": "SOCKS5 Proxies",
   "description": "Open SOCKS5 proxy servers.",
   "status": "active",
-  "generated": "2026-12-12T22:41:03Z",
-  "version": "sha256:c980a480bdfac813c42821336a4131ac418883bf3c989b056e59205b80e61143",
+  "generated": "2026-12-13T13:49:02Z",
+  "version": "sha256:572e0858247c25c4b6cff823eb6a2980158cd1f25bfddd9c6776aac6e8490239",
   "sources": {
     "count": 10,
     "by_status": {
-      "ok": 10
+      "ok": 9,
+      "stale-cache": 1
     },
     "stats": [
       {
@@ -20,16 +21,16 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 58506,
-        "candidates": 4025,
-        "invalid_discarded": 1,
+        "raw_bytes": 58819,
+        "candidates": 4047,
+        "invalid_discarded": 0,
         "within_source_duplicates": 0,
-        "ipv4": 3940,
+        "ipv4": 3966,
         "ipv6": 0,
-        "cidrs_v4": 84,
+        "cidrs_v4": 81,
         "cidrs_v6": 0,
-        "total": 4024,
-        "duration_ms": 56
+        "total": 4047,
+        "duration_ms": 57
       },
       {
         "name": "jetkai_socks5",
@@ -58,15 +59,15 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 3513,
-        "candidates": 175,
+        "raw_bytes": 3532,
+        "candidates": 176,
         "invalid_discarded": 0,
-        "within_source_duplicates": 37,
-        "ipv4": 138,
+        "within_source_duplicates": 30,
+        "ipv4": 146,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 138,
+        "total": 146,
         "duration_ms": 2
       },
       {
@@ -77,15 +78,15 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 183792,
-        "candidates": 6477,
+        "raw_bytes": 184867,
+        "candidates": 6515,
         "invalid_discarded": 0,
-        "within_source_duplicates": 665,
-        "ipv4": 5812,
+        "within_source_duplicates": 676,
+        "ipv4": 5839,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 5812,
+        "total": 5839,
         "duration_ms": 115
       },
       {
@@ -96,15 +97,15 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 6425,
-        "candidates": 311,
+        "raw_bytes": 6043,
+        "candidates": 293,
         "invalid_discarded": 0,
-        "within_source_duplicates": 46,
-        "ipv4": 265,
+        "within_source_duplicates": 71,
+        "ipv4": 222,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 265,
+        "total": 222,
         "duration_ms": 4
       },
       {
@@ -112,8 +113,8 @@
         "category": "socks5-proxies",
         "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
         "priority": 60,
-        "status": "ok",
-        "detail": "",
+        "status": "stale-cache",
+        "detail": "empty response; using stale cache",
         "fetched": true,
         "raw_bytes": 79,
         "candidates": 4,
@@ -134,16 +135,16 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 40313,
-        "candidates": 2109,
+        "raw_bytes": 34173,
+        "candidates": 1781,
         "invalid_discarded": 0,
-        "within_source_duplicates": 278,
-        "ipv4": 1831,
+        "within_source_duplicates": 129,
+        "ipv4": 1652,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 1831,
-        "duration_ms": 29
+        "total": 1652,
+        "duration_ms": 25
       },
       {
         "name": "hookzof_socks5",
@@ -153,15 +154,15 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 125499,
-        "candidates": 6477,
+        "raw_bytes": 126232,
+        "candidates": 6515,
         "invalid_discarded": 0,
-        "within_source_duplicates": 665,
-        "ipv4": 5812,
+        "within_source_duplicates": 676,
+        "ipv4": 5839,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 5812,
+        "total": 5839,
         "duration_ms": 90
       },
       {
@@ -205,24 +206,24 @@
     ]
   },
   "totals": {
-    "ipv4": 8775,
+    "ipv4": 8644,
     "ipv6": 0,
-    "cidrs_v4": 84,
+    "cidrs_v4": 81,
     "cidrs_v6": 0,
-    "all": 8859
+    "all": 8725
   },
   "processing": {
-    "duplicates_removed": 9606,
-    "invalid_discarded": 1,
+    "duplicates_removed": 9614,
+    "invalid_discarded": 0,
     "duration_ms": 1
   },
   "files": {
     "ipv4": {
       "path": "feeds/socks5-proxies/ipv4.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/socks5-proxies/ipv4.txt",
-      "entries": 8775,
-      "sha256": "097cf9721d200368979d7741c77db3a7bc516fd26e3ae5642eb806a7affa2417",
-      "bytes": 125121
+      "entries": 8644,
+      "sha256": "5365ab87141d2142cff7cf66109c37e585526bbe0a910a14864fe1f8aa16e804",
+      "bytes": 123232
     },
     "ipv6": {
       "path": "feeds/socks5-proxies/ipv6.txt",
@@ -234,9 +235,9 @@
     "ipv4-cidrs": {
       "path": "feeds/socks5-proxies/ipv4-cidrs.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/socks5-proxies/ipv4-cidrs.txt",
-      "entries": 84,
-      "sha256": "70939b1e680def9456b21abe4938b17c539ad16023e59464eb464bda56b5393f",
-      "bytes": 1613
+      "entries": 81,
+      "sha256": "3b512aa8b17a9771c2ca39e5844c2d051730cc23f6053ba258913deb235f97e7",
+      "bytes": 1559
     },
     "ipv6-cidrs": {
       "path": "feeds/socks5-proxies/ipv6-cidrs.txt",
