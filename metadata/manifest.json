@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "generator": "openshield-feeds/1.0.0",
-  "generated": "2026-12-17T18:01:47Z",
+  "generated": "2026-12-17T22:27:05Z",
   "repository": "https://github.com/AnAverageBeing/openshield-blocklists",
   "feed_count": 23,
   "totals": {
-    "ipv4": 674426,
-    "ipv6": 1580,
+    "ipv4": 677271,
+    "ipv6": 1557,
     "cidrs_v4": 138996,
     "cidrs_v6": 65,
-    "all": 815067
+    "all": 817889
   },
   "processing": {
     "sources": 80,
     "by_status": {
-      "ok": 74,
-      "stale-cache": 3,
+      "ok": 75,
+      "stale-cache": 2,
       "skipped": 1,
       "failed": 2
     },
-    "duplicates_removed": 245713,
-    "invalid_discarded": 31596,
-    "duration_ms": 40402
+    "duplicates_removed": 247422,
+    "invalid_discarded": 31593,
+    "duration_ms": 55665
   },
   "feeds": [
     {
@@ -29,13 +29,13 @@
       "name": "Abuse Sources",
       "description": "Generic abusers: compromised hosts, attackers, and persistently reported IPs.",
       "status": "active",
-      "version": "sha256:b69b41fb64ffa94d27f6992890d2984d0f2540ca0aa8b24a0ba7a1e14fad4642",
+      "version": "sha256:a80597bde8ab4b48191539ca0f7f6643adc4f377a41e12d408d1d509b2d74b3e",
       "totals": {
-        "ipv4": 524323,
-        "ipv6": 514,
+        "ipv4": 524729,
+        "ipv6": 487,
         "cidrs_v4": 134983,
         "cidrs_v6": 0,
-        "all": 659820
+        "all": 660199
       },
       "sources": 13,
       "metadata": "metadata/abuse.json",
@@ -43,16 +43,16 @@
         "ipv4": {
           "path": "feeds/abuse/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/abuse/ipv4.txt",
-          "entries": 524323,
-          "sha256": "9af5ab3a2cabb819657cb67d3631ba47060d9eb1690223525d7d5b51535af757",
-          "bytes": 7477122
+          "entries": 524729,
+          "sha256": "c8ded853fe596cc1dc9a3ca754209f1814178000edcbfff8a95d2e348ec82831",
+          "bytes": 7482920
         },
         "ipv6": {
           "path": "feeds/abuse/ipv6.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/abuse/ipv6.txt",
-          "entries": 514,
-          "sha256": "64a93bd7536847c01ddbdde1d5310df27358fc67ef7a47b1d6700daeb6f66d77",
-          "bytes": 18439
+          "entries": 487,
+          "sha256": "0e3f3e7a6b15bcc0751a5d1aa92946f2949ec4738d589faa2aeca651b086e4ed",
+          "bytes": 17427
         },
         "ipv4-cidrs": {
           "path": "feeds/abuse/ipv4-cidrs.txt",
@@ -121,13 +121,13 @@
       "name": "Brute Force Sources",
       "description": "IPs performing brute-force authentication attacks across services.",
       "status": "active",
-      "version": "sha256:fb07084ea2e9dea27c5883565e51fb099041fb38eba7b619a726c6287022b699",
+      "version": "sha256:efc2f406f5be3ab502f8f5793850ca56423279e3b8ec9417dc5a913557bb9810",
       "totals": {
-        "ipv4": 1982,
+        "ipv4": 1980,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "all": 1982
+        "all": 1980
       },
       "sources": 2,
       "metadata": "metadata/bruteforce.json",
@@ -135,9 +135,9 @@
         "ipv4": {
           "path": "feeds/bruteforce/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/bruteforce/ipv4.txt",
-          "entries": 1982,
-          "sha256": "1c116489e16ce78c61753d29bce9d992e5ddab76dd0537e7b17450e5b842bff1",
-          "bytes": 28455
+          "entries": 1980,
+          "sha256": "7a5d45865e23349afc7096d7441bae496750170ccd6260c7a8a0d1725b6a3ba5",
+          "bytes": 28431
         },
         "ipv6": {
           "path": "feeds/bruteforce/ipv6.txt",
@@ -259,13 +259,13 @@
       "name": "Credential Stuffing Sources",
       "description": "IPs performing web login brute-force / credential stuffing.",
       "status": "active",
-      "version": "sha256:83b1ac1feb7a31bf7d887c4d7bc2535b1bc57627d4056358e902a1515231617a",
+      "version": "sha256:425d3b33322bb4615d31712106056cb3c4bd2394e1a4f5d778ebbd90a0641a18",
       "totals": {
-        "ipv4": 1437,
-        "ipv6": 53,
+        "ipv4": 1427,
+        "ipv6": 56,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "all": 1490
+        "all": 1483
       },
       "sources": 1,
       "metadata": "metadata/credential-stuffing.json",
@@ -273,16 +273,16 @@
         "ipv4": {
           "path": "feeds/credential-stuffing/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/credential-stuffing/ipv4.txt",
-          "entries": 1437,
-          "sha256": "b28054db12995d1b30dd7382cf3e02ac53608fb934d0646b6ab5b0a36c3ee508",
-          "bytes": 20396
+          "entries": 1427,
+          "sha256": "df137449d44af289d3a053e2449f8bde411f37ab671887f2239f014068685676",
+          "bytes": 20276
         },
         "ipv6": {
           "path": "feeds/credential-stuffing/ipv6.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/credential-stuffing/ipv6.txt",
-          "entries": 53,
-          "sha256": "1d2f4c1a3c55b585a3d4e352e61535cfed556e6202c54e66171a639165aac100",
-          "bytes": 1925
+          "entries": 56,
+          "sha256": "e63e2d5e3fd42e77e8f9771393dbf3cf9508e2396a8eb99a7437b74541bb5946",
+          "bytes": 2039
         },
         "ipv4-cidrs": {
           "path": "feeds/credential-stuffing/ipv4-cidrs.txt",
@@ -351,13 +351,13 @@
       "name": "Known Exploited Infrastructure",
       "description": "Confirmed compromised machines and exploited infrastructure.",
       "status": "active",
-      "version": "sha256:123adf46763e327c56cd61dbabc48a04ec2ba0ef314bd320c2a99d51838e0d28",
+      "version": "sha256:eac7d645e36ee81b74da115a84ae4ee179e7ae8ade4564c7cbe782b7f8ecde70",
       "totals": {
-        "ipv4": 1748,
+        "ipv4": 1752,
         "ipv6": 0,
-        "cidrs_v4": 1635,
+        "cidrs_v4": 1633,
         "cidrs_v6": 0,
-        "all": 3383
+        "all": 3385
       },
       "sources": 2,
       "metadata": "metadata/exploited-infrastructure.json",
@@ -365,9 +365,9 @@
         "ipv4": {
           "path": "feeds/exploited-infrastructure/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/exploited-infrastructure/ipv4.txt",
-          "entries": 1748,
-          "sha256": "27892346b23bbcc475fa84f1e310484a1dd5b8b5886dff15c402ca7a4e3399be",
-          "bytes": 25089
+          "entries": 1752,
+          "sha256": "37cfc9c5d2871522d72c8e72f2d802804c7e301ff275bf781e0190ed998d6226",
+          "bytes": 25148
         },
         "ipv6": {
           "path": "feeds/exploited-infrastructure/ipv6.txt",
@@ -379,9 +379,9 @@
         "ipv4-cidrs": {
           "path": "feeds/exploited-infrastructure/ipv4-cidrs.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/exploited-infrastructure/ipv4-cidrs.txt",
-          "entries": 1635,
-          "sha256": "46af154529bcf5aa26a78b03c5d49ad1f9ed79a69a1411f25d594f4d61688384",
-          "bytes": 25888
+          "entries": 1633,
+          "sha256": "b446d340d855de80c770631c11f0210283eb4dd939de6c9dfdad9fcfe50af253",
+          "bytes": 25859
         },
         "ipv6-cidrs": {
           "path": "feeds/exploited-infrastructure/ipv6-cidrs.txt",
@@ -397,13 +397,13 @@
       "name": "High Risk Networks",
       "description": "Hijacked or criminal-controlled netblocks (e.g. Spamhaus DROP).",
       "status": "active",
-      "version": "sha256:6ee4eaeeb263e4c61492fbc71931e77b2df096799fcbfe4de97e9d6a2593e9e3",
+      "version": "sha256:6db3b7ddacd688a064fb0576b67b9dcc306c1f9faba573b6020b64b545d80bba",
       "totals": {
         "ipv4": 0,
         "ipv6": 0,
-        "cidrs_v4": 1625,
+        "cidrs_v4": 1627,
         "cidrs_v6": 65,
-        "all": 1690
+        "all": 1692
       },
       "sources": 3,
       "metadata": "metadata/high-risk-networks.json",
@@ -425,9 +425,9 @@
         "ipv4-cidrs": {
           "path": "feeds/high-risk-networks/ipv4-cidrs.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/high-risk-networks/ipv4-cidrs.txt",
-          "entries": 1625,
-          "sha256": "5f741b2fd5fc93887b795b60f45c0ee82df5b8462151f2497595ee94cdb37e6f",
-          "bytes": 25706
+          "entries": 1627,
+          "sha256": "920e0694fa0ed3aaf53f399ab9bedcaff54dc830e16fdfad97d6d6111ab9105c",
+          "bytes": 25737
         },
         "ipv6-cidrs": {
           "path": "feeds/high-risk-networks/ipv6-cidrs.txt",
@@ -535,13 +535,13 @@
       "name": "Open HTTP Proxies",
       "description": "Open HTTP/HTTPS proxy servers frequently abused for anonymized attacks.",
       "status": "active",
-      "version": "sha256:317c9426d61e18360eb3af064cb94535c8ca7b5482a83bed2a0b64fedb5d49f7",
+      "version": "sha256:2bbb287ec4082092a77f6702cdf84b74889be02710068889842df20eebd037e3",
       "totals": {
-        "ipv4": 9680,
+        "ipv4": 11192,
         "ipv6": 0,
         "cidrs_v4": 32,
         "cidrs_v6": 0,
-        "all": 9712
+        "all": 11224
       },
       "sources": 15,
       "metadata": "metadata/http-proxies.json",
@@ -549,9 +549,9 @@
         "ipv4": {
           "path": "feeds/http-proxies/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/http-proxies/ipv4.txt",
-          "entries": 9680,
-          "sha256": "10e1a8aeccb6a0b3230705dca6aa80eee0404803cf5324696acb50f1f04b5412",
-          "bytes": 138514
+          "entries": 11192,
+          "sha256": "9b8799983a4ad108443bb88d68f95c4a5b32ce832ecb4960aeed9c8bd6b22ce6",
+          "bytes": 160221
         },
         "ipv6": {
           "path": "feeds/http-proxies/ipv6.txt",
@@ -719,13 +719,13 @@
       "name": "Public Scanners",
       "description": "Internet-wide scanners, probes, and top attacking hosts.",
       "status": "active",
-      "version": "sha256:89cd0490af328df464ff81508c0c4a24b7891fc23c67853e41cc8d5f8ca9c793",
+      "version": "sha256:f33c8cfe5aabdcf90502f635179d909166cbc776d2ee4d33ec04ab715bd5992a",
       "totals": {
-        "ipv4": 17052,
+        "ipv4": 17127,
         "ipv6": 0,
         "cidrs_v4": 18,
         "cidrs_v6": 0,
-        "all": 17070
+        "all": 17145
       },
       "sources": 4,
       "metadata": "metadata/scanners.json",
@@ -733,9 +733,9 @@
         "ipv4": {
           "path": "feeds/scanners/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/scanners/ipv4.txt",
-          "entries": 17052,
-          "sha256": "2bc05e6a40fc5a10af3652c28d7f19ccb318dddfdb816adb718c515ad2ca6923",
-          "bytes": 242755
+          "entries": 17127,
+          "sha256": "0bc2003c77d86a154eba501627e95868c236296b98d418a30d89895f78091ae8",
+          "bytes": 243895
         },
         "ipv6": {
           "path": "feeds/scanners/ipv6.txt",
@@ -748,8 +748,8 @@
           "path": "feeds/scanners/ipv4-cidrs.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/scanners/ipv4-cidrs.txt",
           "entries": 18,
-          "sha256": "5ebf4a766b326e10231769b339744ed74cf89b2d3fc3669980a212eca36dc4f1",
-          "bytes": 436
+          "sha256": "e888edd8f703ecac97aefe639cc5e779e7e4f40a6d747bc8741b13d891d4dede",
+          "bytes": 438
         },
         "ipv6-cidrs": {
           "path": "feeds/scanners/ipv6-cidrs.txt",
@@ -765,13 +765,13 @@
       "name": "SOCKS4 Proxies",
       "description": "Open SOCKS4 proxy servers.",
       "status": "active",
-      "version": "sha256:d5080d8b34c07fadb3f02476426aba76687953ec1183f16061ec037bc5f47ce2",
+      "version": "sha256:e5d2dd3bf8890a31314d59161f221b1f48db700a2ec3ef9a26bb21d6d086dd0b",
       "totals": {
-        "ipv4": 3667,
+        "ipv4": 3935,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "all": 3667
+        "all": 3935
       },
       "sources": 8,
       "metadata": "metadata/socks4-proxies.json",
@@ -779,9 +779,9 @@
         "ipv4": {
           "path": "feeds/socks4-proxies/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/socks4-proxies/ipv4.txt",
-          "entries": 3667,
-          "sha256": "53d073196e72ef43d2c259dc12775073ff7f2765ed9948a7363b0a5bacf074bd",
-          "bytes": 52557
+          "entries": 3935,
+          "sha256": "26f3dddd7f079acc5bd4da6d61b676d47f29e90811191e6e82c795596ce1bdd4",
+          "bytes": 56413
         },
         "ipv6": {
           "path": "feeds/socks4-proxies/ipv6.txt",
@@ -811,13 +811,13 @@
       "name": "SOCKS5 Proxies",
       "description": "Open SOCKS5 proxy servers.",
       "status": "active",
-      "version": "sha256:c13f133d31dce53833fbc8d681291dd229f4c40ec2500db07467a1595fd4c1fd",
+      "version": "sha256:7dee63bb64b4dee8d904cb07814808197405aa8a7358eb9dde0f1c6731be3741",
       "totals": {
-        "ipv4": 8744,
+        "ipv4": 8990,
         "ipv6": 0,
         "cidrs_v4": 79,
         "cidrs_v6": 0,
-        "all": 8823
+        "all": 9069
       },
       "sources": 10,
       "metadata": "metadata/socks5-proxies.json",
@@ -825,9 +825,9 @@
         "ipv4": {
           "path": "feeds/socks5-proxies/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/socks5-proxies/ipv4.txt",
-          "entries": 8744,
-          "sha256": "79117d93f1cbfb87b1a20d329a964dd3807f6d441939424daf7a24f81aeaab64",
-          "bytes": 124687
+          "entries": 8990,
+          "sha256": "38ca7b822663e37b6062fe7b23a3de503f799c788006b06f92ed77f5f7f94213",
+          "bytes": 128232
         },
         "ipv6": {
           "path": "feeds/socks5-proxies/ipv6.txt",
@@ -903,13 +903,13 @@
       "name": "SSH Attackers",
       "description": "IPs attacking SSH services (password guessing, scanning).",
       "status": "active",
-      "version": "sha256:4f7114504c683185a758ef823f73455706eb205c7f01fe86d3914708674bf79b",
+      "version": "sha256:1553d38e23147ae0547695376feab803bca71995a44e6edf6be55c380165486d",
       "totals": {
-        "ipv4": 12536,
-        "ipv6": 18,
+        "ipv4": 12880,
+        "ipv6": 16,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "all": 12554
+        "all": 12896
       },
       "sources": 2,
       "metadata": "metadata/ssh-attackers.json",
@@ -917,16 +917,16 @@
         "ipv4": {
           "path": "feeds/ssh-attackers/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/ssh-attackers/ipv4.txt",
-          "entries": 12536,
-          "sha256": "4b45881efdd5dc2c9a267d4efb3c30bf59c4f3d5ebaa600af4be614a6912a783",
-          "bytes": 179437
+          "entries": 12880,
+          "sha256": "71e39f9e82d34ec707517986000c374cbfe99388ea5a3ee2e55b1384ed91f7f8",
+          "bytes": 184379
         },
         "ipv6": {
           "path": "feeds/ssh-attackers/ipv6.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/ssh-attackers/ipv6.txt",
-          "entries": 18,
-          "sha256": "8067eaabbc19718340ad6c2be17b26af85550a6506249d83543feb25d65f783c",
-          "bytes": 589
+          "entries": 16,
+          "sha256": "242add69bf57877568e1f201179a737e790389635837f3eff0369b795a118b6f",
+          "bytes": 551
         },
         "ipv4-cidrs": {
           "path": "feeds/ssh-attackers/ipv4-cidrs.txt",
@@ -949,13 +949,13 @@
       "name": "Tor Exit Nodes",
       "description": "Tor network exit relays.",
       "status": "active",
-      "version": "sha256:e500aa9c9539b296284f4fceb0c4d420da9f307c790a8f98329c18c87b88fa1a",
+      "version": "sha256:1b1957d067d2dd1ac0cc620c2f12ba0b72613b18853057281fb0841d27bd25de",
       "totals": {
-        "ipv4": 7094,
-        "ipv6": 995,
+        "ipv4": 7096,
+        "ipv6": 998,
         "cidrs_v4": 121,
         "cidrs_v6": 0,
-        "all": 8210
+        "all": 8215
       },
       "sources": 5,
       "metadata": "metadata/tor-exit-nodes.json",
@@ -963,16 +963,16 @@
         "ipv4": {
           "path": "feeds/tor-exit-nodes/ipv4.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/tor-exit-nodes/ipv4.txt",
-          "entries": 7094,
-          "sha256": "9dddbf6cd6c506ed91fbba527d46097a3de0f9dc8cc61238bfe3df3a2c6f9ea2",
-          "bytes": 98220
+          "entries": 7096,
+          "sha256": "9bdfc3870aa1d3f036b34631dbdcf51a483404bc85d93bab9f49ba8c0b86e1ad",
+          "bytes": 98251
         },
         "ipv6": {
           "path": "feeds/tor-exit-nodes/ipv6.txt",
           "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/tor-exit-nodes/ipv6.txt",
-          "entries": 995,
-          "sha256": "22a8395298a00e8322bf73ebf601488fc792c96ca0a1c3629a63c149475fd51d",
-          "bytes": 22119
+          "entries": 998,
+          "sha256": "f391234cffdf3329fe5a970180d47cb8bb9d0b42b5d2febdb093735920f8a60d",
+          "bytes": 22208
         },
         "ipv4-cidrs": {
           "path": "feeds/tor-exit-nodes/ipv4-cidrs.txt",

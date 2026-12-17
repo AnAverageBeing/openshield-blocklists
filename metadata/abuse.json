@@ -4,8 +4,8 @@
   "name": "Abuse Sources",
   "description": "Generic abusers: compromised hosts, attackers, and persistently reported IPs.",
   "status": "active",
-  "generated": "2026-12-17T18:01:47Z",
-  "version": "sha256:b69b41fb64ffa94d27f6992890d2984d0f2540ca0aa8b24a0ba7a1e14fad4642",
+  "generated": "2026-12-17T22:27:05Z",
+  "version": "sha256:a80597bde8ab4b48191539ca0f7f6643adc4f377a41e12d408d1d509b2d74b3e",
   "sources": {
     "count": 13,
     "by_status": {
@@ -50,7 +50,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 150467,
-        "duration_ms": 425
+        "duration_ms": 488
       },
       {
         "name": "abuseipdb_firehol_30d",
@@ -69,7 +69,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 185874,
-        "duration_ms": 3663
+        "duration_ms": 858
       },
       {
         "name": "binary_defense_banlist",
@@ -88,7 +88,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 1509,
-        "duration_ms": 3
+        "duration_ms": 4
       },
       {
         "name": "blocklist_de_all",
@@ -98,16 +98,16 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 398251,
-        "candidates": 27253,
-        "invalid_discarded": 4,
+        "raw_bytes": 391552,
+        "candidates": 26813,
+        "invalid_discarded": 2,
         "within_source_duplicates": 0,
-        "ipv4": 26735,
-        "ipv6": 514,
+        "ipv4": 26324,
+        "ipv6": 487,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 27249,
-        "duration_ms": 508
+        "total": 26811,
+        "duration_ms": 615
       },
       {
         "name": "talos_ip_blacklist",
@@ -145,7 +145,7 @@
         "cidrs_v4": 491,
         "cidrs_v6": 0,
         "total": 18289,
-        "duration_ms": 461
+        "duration_ms": 237
       },
       {
         "name": "greensnow",
@@ -155,16 +155,16 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 37953,
-        "candidates": 2646,
+        "raw_bytes": 37952,
+        "candidates": 2647,
         "invalid_discarded": 0,
         "within_source_duplicates": 0,
-        "ipv4": 2646,
+        "ipv4": 2647,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 2646,
-        "duration_ms": 49
+        "total": 2647,
+        "duration_ms": 60
       },
       {
         "name": "blocklist_net_ua",
@@ -183,7 +183,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 202101,
-        "duration_ms": 4015
+        "duration_ms": 799
       },
       {
         "name": "darklist_de",
@@ -221,7 +221,7 @@
         "cidrs_v4": 4718,
         "cidrs_v6": 0,
         "total": 174614,
-        "duration_ms": 3486
+        "duration_ms": 769
       },
       {
         "name": "voipbl",
@@ -240,7 +240,7 @@
         "cidrs_v4": 131596,
         "cidrs_v6": 0,
         "total": 131596,
-        "duration_ms": 4629
+        "duration_ms": 1996
       },
       {
         "name": "firehol_level3",
@@ -259,36 +259,36 @@
         "cidrs_v4": 646,
         "cidrs_v6": 0,
         "total": 14965,
-        "duration_ms": 281
+        "duration_ms": 44
       }
     ]
   },
   "totals": {
-    "ipv4": 524323,
-    "ipv6": 514,
+    "ipv4": 524729,
+    "ipv6": 487,
     "cidrs_v4": 134983,
     "cidrs_v6": 0,
-    "all": 659820
+    "all": 660199
   },
   "processing": {
-    "duplicates_removed": 214146,
-    "invalid_discarded": 15,
-    "duration_ms": 113
+    "duplicates_removed": 213330,
+    "invalid_discarded": 13,
+    "duration_ms": 72
   },
   "files": {
     "ipv4": {
       "path": "feeds/abuse/ipv4.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/abuse/ipv4.txt",
-      "entries": 524323,
-      "sha256": "9af5ab3a2cabb819657cb67d3631ba47060d9eb1690223525d7d5b51535af757",
-      "bytes": 7477122
+      "entries": 524729,
+      "sha256": "c8ded853fe596cc1dc9a3ca754209f1814178000edcbfff8a95d2e348ec82831",
+      "bytes": 7482920
     },
     "ipv6": {
       "path": "feeds/abuse/ipv6.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/abuse/ipv6.txt",
-      "entries": 514,
-      "sha256": "64a93bd7536847c01ddbdde1d5310df27358fc67ef7a47b1d6700daeb6f66d77",
-      "bytes": 18439
+      "entries": 487,
+      "sha256": "0e3f3e7a6b15bcc0751a5d1aa92946f2949ec4738d589faa2aeca651b086e4ed",
+      "bytes": 17427
     },
     "ipv4-cidrs": {
       "path": "feeds/abuse/ipv4-cidrs.txt",
