@@ -4,12 +4,13 @@
   "name": "Public Scanners",
   "description": "Internet-wide scanners, probes, and top attacking hosts.",
   "status": "active",
-  "generated": "2026-12-25T18:58:10Z",
-  "version": "sha256:3f2ae1feedd7d0fcf58b799ac37e5092569a109deadbd1247a65ea803757f3c4",
+  "generated": "2026-12-26T01:41:47Z",
+  "version": "sha256:1bbb9e79a96d2cef7f81c0db2fdf29132270a6ade18667abc5b70655e7586a31",
   "sources": {
     "count": 4,
     "by_status": {
-      "ok": 4
+      "ok": 3,
+      "stale-cache": 1
     },
     "stats": [
       {
@@ -20,7 +21,7 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 213353,
+        "raw_bytes": 213069,
         "candidates": 15000,
         "invalid_discarded": 0,
         "within_source_duplicates": 0,
@@ -29,7 +30,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 15000,
-        "duration_ms": 341
+        "duration_ms": 250
       },
       {
         "name": "dshield_block",
@@ -48,15 +49,15 @@
         "cidrs_v4": 20,
         "cidrs_v6": 0,
         "total": 20,
-        "duration_ms": 1
+        "duration_ms": 0
       },
       {
         "name": "ipsum_stamparm_l5",
         "category": "scanners",
         "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/5.txt",
         "priority": 30,
-        "status": "ok",
-        "detail": "",
+        "status": "stale-cache",
+        "detail": "fetch failed (HTTPError: HTTP Error 503: Backend.max_conn reached); using stale cache",
         "fetched": true,
         "raw_bytes": 56048,
         "candidates": 3906,
@@ -67,7 +68,7 @@
         "cidrs_v4": 0,
         "cidrs_v6": 0,
         "total": 3906,
-        "duration_ms": 11
+        "duration_ms": 58
       },
       {
         "name": "dataplane_sipinvitation",
@@ -77,38 +78,38 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 11723,
-        "candidates": 79,
+        "raw_bytes": 11614,
+        "candidates": 78,
         "invalid_discarded": 0,
         "within_source_duplicates": 0,
-        "ipv4": 79,
+        "ipv4": 78,
         "ipv6": 0,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 79,
-        "duration_ms": 6
+        "total": 78,
+        "duration_ms": 4
       }
     ]
   },
   "totals": {
-    "ipv4": 16620,
+    "ipv4": 16559,
     "ipv6": 0,
     "cidrs_v4": 20,
     "cidrs_v6": 0,
-    "all": 16640
+    "all": 16579
   },
   "processing": {
-    "duplicates_removed": 852,
+    "duplicates_removed": 911,
     "invalid_discarded": 0,
-    "duration_ms": 2
+    "duration_ms": 1
   },
   "files": {
     "ipv4": {
       "path": "feeds/scanners/ipv4.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/scanners/ipv4.txt",
-      "entries": 16620,
-      "sha256": "7e8d48345ba3b40e02c78c228eaed536a5e93103b0261d0438ed0a471b761c54",
-      "bytes": 236392
+      "entries": 16559,
+      "sha256": "3ff5eda1177f7181f06b90a91e6ecf16c18fc85d073114246dd998abe5d744fc",
+      "bytes": 235298
     },
     "ipv6": {
       "path": "feeds/scanners/ipv6.txt",
