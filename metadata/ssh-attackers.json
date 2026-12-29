@@ -4,8 +4,8 @@
   "name": "SSH Attackers",
   "description": "IPs attacking SSH services (password guessing, scanning).",
   "status": "active",
-  "generated": "2026-12-28T22:56:19Z",
-  "version": "sha256:7c8739f7bfc880e13b0f84a943fc8570b3f5aa59984744ce9989a3c4da5ff182",
+  "generated": "2026-12-29T07:38:14Z",
+  "version": "sha256:14ebd8fada73eddd57c713cc19aff979b0cf75468acb440b4fd2751ee4fbbcb7",
   "sources": {
     "count": 2,
     "by_status": {
@@ -20,16 +20,16 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 80650,
-        "candidates": 5629,
+        "raw_bytes": 80520,
+        "candidates": 5633,
         "invalid_discarded": 0,
         "within_source_duplicates": 0,
-        "ipv4": 5618,
-        "ipv6": 11,
+        "ipv4": 5630,
+        "ipv6": 3,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 5629,
-        "duration_ms": 94
+        "total": 5633,
+        "duration_ms": 127
       },
       {
         "name": "dataplane_sshpwauth",
@@ -39,28 +39,28 @@
         "status": "ok",
         "detail": "",
         "fetched": true,
-        "raw_bytes": 1653129,
-        "candidates": 15713,
+        "raw_bytes": 1639899,
+        "candidates": 15586,
         "invalid_discarded": 0,
         "within_source_duplicates": 0,
-        "ipv4": 15710,
+        "ipv4": 15583,
         "ipv6": 3,
         "cidrs_v4": 0,
         "cidrs_v6": 0,
-        "total": 15713,
-        "duration_ms": 772
+        "total": 15586,
+        "duration_ms": 1129
       }
     ]
   },
   "totals": {
-    "ipv4": 17379,
-    "ipv6": 14,
+    "ipv4": 17314,
+    "ipv6": 6,
     "cidrs_v4": 0,
     "cidrs_v6": 0,
-    "all": 17393
+    "all": 17320
   },
   "processing": {
-    "duplicates_removed": 3949,
+    "duplicates_removed": 3899,
     "invalid_discarded": 0,
     "duration_ms": 2
   },
@@ -68,16 +68,16 @@
     "ipv4": {
       "path": "feeds/ssh-attackers/ipv4.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/ssh-attackers/ipv4.txt",
-      "entries": 17379,
-      "sha256": "9e2e6606d84788d56c2fd4e067d98a6e45422b3cd870b76f8b52ee71c9691638",
-      "bytes": 248803
+      "entries": 17314,
+      "sha256": "46e28867f94882df40f2fbab27068fa86d7f9b6f0fc0a4ab0ed45cba87859181",
+      "bytes": 247787
     },
     "ipv6": {
       "path": "feeds/ssh-attackers/ipv6.txt",
       "url": "https://raw.githubusercontent.com/AnAverageBeing/openshield-blocklists/main/feeds/ssh-attackers/ipv6.txt",
-      "entries": 14,
-      "sha256": "c6556c9c61e75377e485a95d4a2b4695b77ab27940427414f1479ef379ef8a28",
-      "bytes": 536
+      "entries": 6,
+      "sha256": "629480a84203f0fc934626019d1431f39e2b8c5e302d15fbd9a58890ccdcf787",
+      "bytes": 291
     },
     "ipv4-cidrs": {
       "path": "feeds/ssh-attackers/ipv4-cidrs.txt",
